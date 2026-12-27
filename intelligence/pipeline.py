@@ -24,7 +24,7 @@ def parse(text, symbol):
         if date.fromisoformat(day).isoformat()!=day or day<=previous:
             raise ValueError('Invalid calendar or order')
         previous = day
-        if not '2000' <= day < '2025':
+        if not '2000' <= day < '2026':
             continue
         if value in ('','.'):
             missing += 1
@@ -35,7 +35,7 @@ def parse(text, symbol):
         if output and (date.fromisoformat(day)-date.fromisoformat(output[-1][0])).days>7:
             raise ValueError('Unexpected gap')
         output.append((day,price))
-    if any(sum(d.startswith(str(y)) for d,_ in output)<240 for y in range(2000,2025)):
+    if any(sum(d.startswith(str(y)) for d,_ in output)<240 for y in range(2000,2026)):
         raise ValueError('Incomplete year')
     return output, missing
 
@@ -75,4 +75,5 @@ def load(symbol):
 
 if __name__=='__main__':
     build()
+
 

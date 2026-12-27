@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "windows": [
+    20,
+    60
+  ],
+  "baseline_bps": 5,
+  "stress_bps": 15,
+  "delay": 10,
+  "step": 5,
+  "folds": [
+    [
+      2010,
+      2015
+    ],
+    [
+      2015,
+      2020
+    ],
+    [
+      2020,
+      2025
+    ]
+  ],
+  "holdout": [
+    2025,
+    2026
+  ],
+  "selection": "higher expanding net return, shorter window breaks ties",
+  "family": 40
+}
