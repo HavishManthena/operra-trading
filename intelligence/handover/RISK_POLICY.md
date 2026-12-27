@@ -1,0 +1,7 @@
+# Mandatory manual simulation policy
+
+Default deny paper writes. Only a human operator may authorize each mutation via the --paper-write switch. Keep that switch and raw shell inaccessible to the agent. The flag signals intent, not identity. There is no authenticated gateway. Autonomous access is prohibited until a supervisor validates caller identity, scoped permissions, account isolation and immutable audit logs. There is no live adapter.
+
+Each separate USD 100,000 replay starts at panel index 3000. Cash and marks are integers in 1/10000 USD. One pending market order across all three currencies. Whole signed units only, absolute cap 5,000 per observation, no shorts or negative cash. Unique IDs for account lifetime. At next mark charge 5 bp rounded up to a monetary tick. Reject post-trade single name above 20% or gross above 50%. No actual liquidity information exists. The cap is a conservative simulator constraint and cannot validate available volume.
+
+A marked loss of at least 2% since prior step or 8% from peak, or a marked exposure breach, freezes the account. An order that would violate limits is rejected. Emergency stop cancels pending work and freezes further steps. Existing holdings remain frozen, never auto-liquidated. No reset or policy-edit command. Investigate before authorizing a separate book. Never evade a halt by creating another account. Research weights can exceed these limits. No strategy has automated paper approval.

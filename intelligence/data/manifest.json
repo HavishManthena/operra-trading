@@ -1,0 +1,29 @@
+{
+  "DEXUSEU": {
+    "version": 1,
+    "source": "https://fred.stlouisfed.org/series/DEXUSEU",
+    "sha256": "903c519517200eb1cf93f7a308fa99f86301c750ae75cb19908cb58955871fd0",
+    "count": 6518,
+    "start": "2000-01-03",
+    "end": "2025-12-31",
+    "blanks_removed": 265
+  },
+  "DEXUSUK": {
+    "version": 1,
+    "source": "https://fred.stlouisfed.org/series/DEXUSUK",
+    "sha256": "1da8ea1ab89ae797565b3188a093dd855fbe27f71aaec1ecc3c9a47323881d3f",
+    "count": 6518,
+    "start": "2000-01-03",
+    "end": "2025-12-31",
+    "blanks_removed": 265
+  },
+  "DEXUSAL": {
+    "version": 1,
+    "source": "https://fred.stlouisfed.org/series/DEXUSAL",
+    "sha256": "9b35beb2e31d65e18482223a088638a3dd3ed5e721609c7d8ba183b9b0e87af9",
+    "count": 6518,
+    "start": "2000-01-03",
+    "end": "2025-12-31",
+    "blanks_removed": 265
+  }
+}
