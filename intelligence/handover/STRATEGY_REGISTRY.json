@@ -1,0 +1,1054 @@
+[
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Mean n/4 > mean n",
+    "evaluations": [
+      "fcb1c7c18b486ecbc24471801467ab63086f83676a9fa18671b22af3927cc254",
+      "0aeb195863ea10790688b0111ba11a6520b2640f8c135e461f2a36f066f78d26",
+      "91b6c110dec2107c30db21dcfa34168785a4d95de8ef07cdc12622073f3aac75",
+      "979a745f983d21c1c6f0bfae64b42faca830c79f94870792e070e0147ce857bb"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "sideways whipsaw",
+    "holdout_net": 0.04403897909733279,
+    "hypothesis": "Persistent trends lift short averages",
+    "id": 1,
+    "name": "SMA crossover",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "EMA n/4 > EMA n",
+    "evaluations": [
+      "1b653f4a6b8070ed1f9e266146dcfe4f988bc89f39bf9739f01b64a0e1c87ee2",
+      "f90c7edd47bac33106dd52c7d0fe49d138aff25db5e18cb1b3a66bf0d18be681",
+      "b1c52b02a6d9c300f4c38adc8413b0d76518d271e2c7e3ef864b33b6c143871b",
+      "fa4c0eb5b8c743bcb59c09d1b96c373fa90883b57e45cf6ab10c4bad54165f39"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "noise amplification",
+    "holdout_net": 0.025498503926505656,
+    "hypothesis": "Recent trends deserve greater weight",
+    "id": 2,
+    "name": "EMA crossover",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "TS"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "EMA n/2 minus EMA n above its EMA n/4 over last floor(n/3) readings",
+    "evaluations": [
+      "313766af4781ac8cba396d7aac197f750f6821e17cc07102bcead73cd813c903",
+      "1a5be0f7fbb8530fd1b7ebe4ce2c23b0518a71e0551f191892779ad5e4847f9b",
+      "1b00cd9cb92615fa5f8a572677e60ff7a77aa34bb639b1393ba120990369feca",
+      "cb659a8dd6662bb1552cae144480eac5ad4722bfac73a374b031b9559a5677f7"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "late reversals",
+    "holdout_net": 0.04484195534414215,
+    "hypothesis": "Trend acceleration sustains moves",
+    "id": 3,
+    "name": "MACD trend",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Above prior n maximum, exit at or below prior n/2 minimum",
+    "evaluations": [
+      "7a071bad13e88aaaf0b6382b0649440c4845571960b34fccca3826bc2f5e3f60",
+      "0da3dbd8d87cdd1a2cbd41ad4acb071e70ec1c8b2916d618f79a8fd0dd2a95c1",
+      "f1e276b861987216c228654c805b6189592ffb6e7eea3824629927b298d8aea9",
+      "1b94e98454c0802474cc261c47f38e93223915e8ef26dec8dbee7bc7895c050e"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "false breaks",
+    "holdout_net": 0.018869308668754803,
+    "hypothesis": "Range escapes can persist",
+    "id": 4,
+    "name": "Donchian breakout",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "gap risk",
+    "holdout_net": null,
+    "hypothesis": "Range-scaled exits adapt to shocks",
+    "id": 5,
+    "name": "Supertrend ATR",
+    "requires": "Daily OHLC with gaps, 100 bars",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "chop",
+    "holdout_net": null,
+    "hypothesis": "Accelerating stop follows directional moves",
+    "id": 6,
+    "name": "Parabolic SAR",
+    "requires": "Daily highs and lows, 100 bars",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "TS"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Price above n observations ago",
+    "evaluations": [
+      "0837c077cbe1c43c3e4d11f4a051c32add42e454e21297a9ff2aa5d94c25bcbf",
+      "cbb0dfbff640bea5bfdb7e3a1825ef9704692a396a9420df3623ad0267cf6857",
+      "09bd48c709ccd0a7fe8d5353fbfb29a7ca25e7eecd0d1a23ccd65b1178c7a2d1",
+      "ef9ce731c6174cc3756b48c3cfad1305f11d0f07590759c11e8242694247d6c9"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "crash reversals",
+    "holdout_net": 0.026828360151675223,
+    "hypothesis": "Positive trailing return persists",
+    "id": 7,
+    "name": "Time series momentum",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "lag",
+    "holdout_net": null,
+    "hypothesis": "Directional strength filters noise",
+    "id": 8,
+    "name": "ADX trend",
+    "requires": "Daily high low close, 100 bars",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "PPP"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Simple RSI n below 30, exit at 70 or higher",
+    "evaluations": [
+      "a7aa764e6772064fc784836047de1a63cba031d304ea764333811ff7ea025bea",
+      "6a3cd687b83f5cbc9492852ad39f9fea2990b0fe9b3f698371268fac3cf113f2",
+      "f51d85cb5b8a49d71a3ca92954db43c6e52ad405e1e1b75dcf87237d426d9b4a",
+      "a109efebb2e5776389d4aa0ba94a21633c588d16edcacdf0e8d96f17c5c8a9bd"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "persistent decline",
+    "holdout_net": 0.0,
+    "hypothesis": "Oversold bounces in ranges",
+    "id": 9,
+    "name": "RSI reversal",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "PPP"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Rolling n population z below -2, exit at zero or above",
+    "evaluations": [
+      "efe4d6c970caa77feecfea13e227bc1ea57d531a49df01417517942845126956",
+      "8c0facb70c0b05cbffc7c728b1d6d5fea2b46cf8f1ef2115e518fea9cfcd0a09",
+      "ab0d838e1c5e2fb51657a0b626c6c9e06ce1a9b5e014819a70e564e84092a766",
+      "3441af0ac6f3672ebfbdd298fe3602be1ce42f5ce27ada67f565b7f7ebbfe37d"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "trend breaks",
+    "holdout_net": 0.021560728702725296,
+    "hypothesis": "Large deviations normalize",
+    "id": 10,
+    "name": "Bollinger reversion",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "PPP"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Set sleeve fraction to clamp(-z/2,0,1) each review",
+    "evaluations": [
+      "2d02c34f465d82b81a801283234bed0ec7c3bd38cb93b20ad36c529dacbd7a6e",
+      "c163c10e533a990c6e368534afcec898b9ae7454a3091f1182475497ef5b6f68",
+      "5034a4aec2df99781402474924d2578a1ca27f6fccc3683db40b42b95aa65f50",
+      "3e90f3ecd94bef93a52f3019da9d930cb021586e3246eefb6aa9e63047be2fab"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "unstable mean",
+    "holdout_net": 0.012306883108520461,
+    "hypothesis": "Deeper dislocations support larger reversal positions",
+    "id": 11,
+    "name": "Z-score sizing",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "FX"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Price below n/4 observations ago",
+    "evaluations": [
+      "4e067442b3856f25825385d76cc808578c4b9004b9d330cb5d309572cb967156",
+      "477ae16009873492abd036e2e5b2316acd28d3fbeb87e418e80d11e074bd6b5a",
+      "725d68e2fa6e13b75ca1d27e6220b2b8d6bf35332f4e8f54b0589465671251b7",
+      "d9a72a5e5a4f94d9600fea7c326dad1755219ecbc985a46e83eeb317c2aa47db"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "persistent trends",
+    "holdout_net": 0.03801122996891282,
+    "hypothesis": "Short liquidity shocks fade",
+    "id": 12,
+    "name": "Short return reversal",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "FX"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "informed flow",
+    "holdout_net": null,
+    "hypothesis": "Temporary order flow pressure fades",
+    "id": 13,
+    "name": "VWAP deviation",
+    "requires": "Intraday trades with volume, 60 sessions",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "PAIR"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "structural breaks",
+    "holdout_net": null,
+    "hypothesis": "Stationary spreads may converge",
+    "id": 14,
+    "name": "Cointegration pairs",
+    "requires": "Synchronized histories 3 years, hedge and short borrow model",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "PAIR"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "crowding",
+    "holdout_net": null,
+    "hypothesis": "Relative residuals can normalize",
+    "id": 15,
+    "name": "Statistical arbitrage",
+    "requires": "Broad survivorship-free panel 3 years plus borrow",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "FX"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "news gaps",
+    "holdout_net": null,
+    "hypothesis": "Overnight imbalance unwinds",
+    "id": 16,
+    "name": "Overnight gap reversal",
+    "requires": "Official opens and prior closes 2 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "CS"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Allocate entirely to largest n return",
+    "evaluations": [
+      "3509928ccf39455186b7b47d0b25f0e8affff50cc5a0022d9219c33c58a031a4",
+      "d900a8596497abedc0f5d1715f0be75798eeb152407bba61f4e9e762b6c925d4",
+      "32dd519ac7739c522c4866d4e506b70db03511658dd350fdb50d75aee23e9f7d",
+      "b705cd2720a355cd84d7259efcf76033887ef340944d4d5b1fc82564b8b6d98d"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "winner concentration",
+    "holdout_net": 0.13788348282350338,
+    "hypothesis": "Relative winners persist",
+    "id": 17,
+    "name": "Cross-sectional momentum",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Allocate entirely to largest n return",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "CS"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Allocate 2/3,1/3,0 descending n return",
+    "evaluations": [
+      "d9e1afc02b2b1b1c94da042c71ab5a70d8803b1bbea62112f211bd34a1b18b86",
+      "d467bce7735c39a811859b51de548ba0f372817611224299dd7a01ecde8432e8",
+      "beaf607f7d9593997a34a7db4365f0d97dc350a75f266fd757be73515e295b29",
+      "e0b998d9fd266cfd8a0b54023886fdfede745a9cc3abcef13516f1e2120ddcb9"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "correlated losses",
+    "holdout_net": 0.13127235194764197,
+    "hypothesis": "Rank diversification reduces single-winner dependence",
+    "id": 18,
+    "name": "Relative strength ranking",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Allocate 2/3,1/3,0 descending n return",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "CS",
+      "TS"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Top n winner only when positive",
+    "evaluations": [
+      "68f98ce64f36f7b8359af35b9d50b9a4f29100c037f8a40e43b2921439229cad",
+      "056264fdfc635799927869360c393091c049fd7c4e577397a0e7454157a86dfb",
+      "3905a1526d88ef1b9c3fa41b1b0a81cf81c812880d8f1d2b29689f130a6546ed",
+      "4f087d0b8a8181f4364c3f0f7bc20fa4b7a7412d0f0edb2931c323f3f5e59298"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "cash drag",
+    "holdout_net": 0.09880042709610004,
+    "hypothesis": "Avoid weak absolute trends",
+    "id": 19,
+    "name": "Dual momentum",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Top n winner only when positive",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "CS"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "classification drift",
+    "holdout_net": null,
+    "hypothesis": "Industry trends persist",
+    "id": 20,
+    "name": "Sector rotation",
+    "requires": "Point-in-time sector total returns 5 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "NEWS"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "revised consensus",
+    "holdout_net": null,
+    "hypothesis": "Consensus errors diffuse slowly",
+    "id": 21,
+    "name": "Earnings surprise momentum",
+    "requires": "Timestamped estimates and releases 5 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "NEWS"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "event overlap",
+    "holdout_net": null,
+    "hypothesis": "Delayed response to announcements",
+    "id": 22,
+    "name": "Post earnings drift",
+    "requires": "As-released earnings and adjusted equity prices 5 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "auction noise",
+    "holdout_net": null,
+    "hypothesis": "Early order flow predicts direction",
+    "id": 23,
+    "name": "Opening range breakout",
+    "requires": "Minute bars and exchange calendars 2 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "gap fills",
+    "holdout_net": null,
+    "hypothesis": "Range expansion confirms direction",
+    "id": 24,
+    "name": "ATR volatility breakout",
+    "requires": "Daily OHLC 2 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Prior n price SD below preceding n SD and price above prior mean plus two SD, exit at or below current n mean",
+    "evaluations": [
+      "73c4499897088ff3e304fb2441e4f0ee2865ef0cf88cdd555a946a20291a1a25",
+      "c620aa90a8fd114517a5e955c37a354df62cdf1f5da7f99d0549b774a9c3d074",
+      "f156429bc36e8126fbc208d64fdb4fde29c967ca2124bd2540dc7e53f0674f7a",
+      "2c63bfe23b656b81bea7b90fea4fa2927bbc0e2b8b534aa2816c95daf7e90803"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "false expansion",
+    "holdout_net": 0.03357534111849758,
+    "hypothesis": "Break after declining dispersion",
+    "id": 25,
+    "name": "Bollinger squeeze",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "volume anomalies",
+    "holdout_net": null,
+    "hypothesis": "Participation confirms trend",
+    "id": 26,
+    "name": "Volume breakout",
+    "requires": "Adjusted daily OHLCV 2 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "TECH"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Previous n-1 range below 60% of preceding n range and above previous n-1 high, exit at or below n mean",
+    "evaluations": [
+      "91d3893d8984c1e451d1ec4d4e49e4d4cd16e9169ec59a52ebd99ec4c0f50c47",
+      "a9c184f5c1ba6346a6f8cabeb920926a5d96ea4b48b9eb1fbdecb352d1bf9ebf",
+      "fece4bea516adcd908b769fbcbdd52a1965dd63b87a2810fcc21bfe8354549c9",
+      "90f6f91cfbbd56daf036b629adf2a1b5e7964e7f831453710ce6ab5ca113b120"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "brief spikes",
+    "holdout_net": -0.0009480630496779829,
+    "hypothesis": "Narrow range precedes escape",
+    "id": 27,
+    "name": "Volatility contraction",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "VOL"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "SD of returns inside n prices below that inside 2n prices",
+    "evaluations": [
+      "266358b1b43a8bff1de73e5119113049979e5487be6491d76bf544b7635ad3a9",
+      "f973a68dc9a6c8eee9df8b45777ad411724839abcca7973e7287547a1ead95fd",
+      "02740c068f88843776df8e71b15c4ff669c9d912f6cd3757011149c36179228a",
+      "aa367464c8d4ba20bdfb2108b619dfd1ae6730a9c81e42d0f4d075ade1a43770"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "missed rebounds",
+    "holdout_net": 0.01939658268616329,
+    "hypothesis": "Quiet periods permit exposure",
+    "id": 28,
+    "name": "Volatility regime switch",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "one third sleeve per currency, unallocated in cash",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "GP"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "value traps",
+    "holdout_net": null,
+    "hypothesis": "Cheap assets may compensate distress",
+    "id": 29,
+    "name": "Value investing",
+    "requires": "Historical fundamentals and total returns 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "Q"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "valuation risk",
+    "holdout_net": null,
+    "hypothesis": "Durable businesses command premia",
+    "id": 30,
+    "name": "Quality investing",
+    "requires": "As-filed balance sheets and earnings 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "LOW"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "sector bias",
+    "holdout_net": null,
+    "hypothesis": "Defensive stocks may be underowned",
+    "id": 31,
+    "name": "Low volatility factor",
+    "requires": "Historical equity constituents and total returns 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "Q",
+      "GP"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "factor overlap",
+    "holdout_net": null,
+    "hypothesis": "Different premia diversify",
+    "id": 32,
+    "name": "Multifactor",
+    "requires": "Point-in-time equity panel and fundamentals 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "GP"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "restatements",
+    "holdout_net": null,
+    "hypothesis": "Profitable assets may be underpriced",
+    "id": 33,
+    "name": "Profitability",
+    "requires": "Gross profits and lagged assets 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "GP",
+      "Q"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "terminal assumptions",
+    "holdout_net": null,
+    "hypothesis": "Growth at disciplined prices",
+    "id": 34,
+    "name": "Growth and valuation",
+    "requires": "As-filed sales and valuation histories 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "PAR"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Positive equal-risk weights from n returns via 60 coordinate sweeps",
+    "evaluations": [
+      "7304d828275cc9b151d3ffcb1cea4bcd8322289c66f336475008182ad23a29dd",
+      "2e3d19ccba42795e182f25223f8fbf4ba6a78ff5106b4c5faa11929476dd6d0b",
+      "9b4f34b8edcb032b1f58d1862060b3ebf9dfaac7722a34b32bfd517b40e4a1c6",
+      "37a27088c7d5ac6cf54974aae7f3128da76236739d28e23115b16fd5c09b083b"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "correlation shocks",
+    "holdout_net": 0.09726481193445635,
+    "hypothesis": "Balance contributions to variance",
+    "id": 35,
+    "name": "Risk parity",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Positive equal-risk weights from n returns via 60 coordinate sweeps",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "VOL"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Scale equal weights by min(1,8% / annualized n-return basket SD)",
+    "evaluations": [
+      "b2d07c9d901c91d86e0471c74abbc66e22f0687f67af4488f8e6141683dfea4c",
+      "24297750431f652388487c285e204c85e49213874c265b33b3333821d05e82fb",
+      "4539cba40dedf961059d7605fd0882023c98a3c597f5230f04c7da6522e98d7b",
+      "d56779234a99ddebb070ed168622789e3c26e4985ae4f64cbd9d835c580cd9c2"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "lagged shock",
+    "holdout_net": 0.10015192075604462,
+    "hypothesis": "Reduce risk in turbulence",
+    "id": 36,
+    "name": "Volatility targeting",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Scale equal weights by min(1,8% / annualized n-return basket SD)",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "MV"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "joint drawdowns",
+    "holdout_net": null,
+    "hypothesis": "Safe assets may cushion declines",
+    "id": 37,
+    "name": "Defensive rotation",
+    "requires": "Investable defensive and risky total return series 10 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "MACRO"
+    ],
+    "cost_bps": [],
+    "entry_exit": null,
+    "evaluations": [],
+    "experiment_index": null,
+    "failure": "data revisions",
+    "holdout_net": null,
+    "hypothesis": "Inflation and growth alter exposures",
+    "id": 38,
+    "name": "Macro regime",
+    "requires": "Vintage releases and multi-asset total returns 15 years",
+    "risk": "blocked",
+    "sizing": null,
+    "status": "DATA_BLOCKED",
+    "tests": null,
+    "version": 1,
+    "windows": []
+  },
+  {
+    "context_sources": [
+      "MV"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Minimize n-return variance on long-only 10 percentage point simplex grid",
+    "evaluations": [
+      "90d0314d6c508f0553f532d47a1b803a39fc499c2449165525462aff2135c58d",
+      "3294f935cf3abf596014a832e7a2c36abb6a442bc6e3f630806dc6f7416a8f1a",
+      "a35382c4ef8fd73471a835d01bfb16dc0bdcb7e4dd5fc07d46eb417111c185fd",
+      "f180fb2ffc930d207a15ecb91e11d712687ac4588128ab6639c0f1dff3c4bf00"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "covariance error",
+    "holdout_net": 0.06565032577497876,
+    "hypothesis": "Low covariance may reduce total risk",
+    "id": 39,
+    "name": "Minimum variance",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Minimize n-return variance on long-only 10 percentage point simplex grid",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  },
+  {
+    "context_sources": [
+      "MV"
+    ],
+    "cost_bps": [
+      5,
+      15
+    ],
+    "entry_exit": "Reset equal if any lagged weight deviates by more than n/1000, otherwise drift",
+    "evaluations": [
+      "796a4214ab20ce25c17d7a3751a781194f1f5031c3d2218347f5f2e94c016232",
+      "3099bad7f34ccf8486a913b245a591a2cbd9cd70c998e441da8cff943690fa64",
+      "4747bcb6734fcd52e6172afdb12a8acee2801113654eb0bcbed216946e2b387d",
+      "67636bf5dbc612fe170ae9b586179714539e9c0aca358fc2873e22dc0904b8b8"
+    ],
+    "experiment_index": "EXPERIMENT_RESULTS.json folds by strategy and start, including uncertainty and all run IDs",
+    "failure": "delayed rebalance",
+    "holdout_net": 0.10088204411857604,
+    "hypothesis": "Bands reduce unnecessary turnover",
+    "id": 40,
+    "name": "Threshold rebalancing",
+    "requires": "3 aligned daily H.10 USD rates, 3n+10 warmup and 2 evaluation rows",
+    "risk": "long only, gross <=100%, no leverage. Offline research only.",
+    "sizing": "Reset equal if any lagged weight deviates by more than n/1000, otherwise drift",
+    "status": "OUT_OF_SAMPLE_TESTED",
+    "tests": "test_lab.Rules.test_each and test_delayed_information",
+    "version": 1,
+    "windows": [
+      20,
+      60
+    ]
+  }
+]

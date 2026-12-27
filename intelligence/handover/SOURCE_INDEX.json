@@ -1,0 +1,128 @@
+[
+  {
+    "id": "H10",
+    "title": "Federal Reserve H.10 schedule",
+    "url": "https://www.federalreserve.gov/releases/H10/about.htm",
+    "scope": "Weekly publication makes same-day use suspect.",
+    "version": 1
+  },
+  {
+    "id": "FX",
+    "title": "Levich and Thomas, technical rules in foreign exchange",
+    "url": "https://www.nber.org/papers/w3818",
+    "scope": "Historical bootstrap evidence depends on period and trading assumptions.",
+    "version": 1
+  },
+  {
+    "id": "ADAPT",
+    "title": "Neely, Weller and Ulrich, Adaptive Markets Hypothesis",
+    "url": "https://files.stlouisfed.org/files/htdocs/wp/2006/2006-046.pdf",
+    "scope": "Early filter and moving average successes weakened. Check stability.",
+    "version": 1
+  },
+  {
+    "id": "TECH",
+    "title": "Brock, Lakonishok and LeBaron, simple trading rules",
+    "url": "https://doi.org/10.1111/j.1540-6261.1992.tb04681.x",
+    "scope": "Equity moving averages and range breaks motivate tests, not FX transfer.",
+    "version": 1
+  },
+  {
+    "id": "TS",
+    "title": "Moskowitz, Ooi and Pedersen, time series momentum",
+    "url": "https://www.aqr.com/Insights/Research/Journal-Article/Time-Series-Momentum",
+    "scope": "Longer horizon futures and forwards evidence uses excess returns.",
+    "version": 1
+  },
+  {
+    "id": "CS",
+    "title": "BIS currency momentum, working paper 366",
+    "url": "https://www.bis.org/publications/working-paper-366-currency-momentum-strategies",
+    "scope": "Currency sorts depend on implementation costs and breadth.",
+    "version": 1
+  },
+  {
+    "id": "PPP",
+    "title": "Frankel and Rose, panel PPP",
+    "url": "https://www.nber.org/papers/w5006",
+    "scope": "Long-horizon real exchange rate reversion cannot validate short nominal oscillators.",
+    "version": 1
+  },
+  {
+    "id": "PAIR",
+    "title": "Gatev et al., pairs trading",
+    "url": "https://www.nber.org/papers/w7032",
+    "scope": "Distance matching precedent, distinct from cointegration.",
+    "version": 1
+  },
+  {
+    "id": "VOL",
+    "title": "Moreira and Muir, volatility managed portfolios",
+    "url": "https://www.nber.org/papers/w22208",
+    "scope": "Risk scaling motivates testing, not a forecast.",
+    "version": 1
+  },
+  {
+    "id": "PAR",
+    "title": "AQR, Risk Parity Risk Management and the Real World",
+    "url": "https://www.aqr.com/Insights/Research/White-Papers/Risk-Parity-Risk-Management-and-the-Real-World",
+    "scope": "Allocation by risk requires covariance and implementation checks.",
+    "version": 1
+  },
+  {
+    "id": "MV",
+    "title": "Markowitz, Portfolio Selection",
+    "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+    "scope": "Portfolio variance depends on cross-asset covariance.",
+    "version": 1
+  },
+  {
+    "id": "MULT",
+    "title": "Harvey, Liu and Zhu, cross section of expected returns",
+    "url": "https://www.nber.org/papers/w20592",
+    "scope": "Testing many signals raises false-discovery risk.",
+    "version": 1
+  },
+  {
+    "id": "Q",
+    "title": "Asness et al., Quality Minus Junk",
+    "url": "https://www.aqr.com/Insights/Research/Working-Paper/Quality-Minus-Junk",
+    "scope": "Quality is multidimensional and data intensive.",
+    "version": 1
+  },
+  {
+    "id": "GP",
+    "title": "Novy-Marx, gross profitability premium",
+    "url": "https://cir.nii.ac.jp/crid/1360574093756118528",
+    "scope": "Gross profitability is a candidate equity sort.",
+    "version": 1
+  },
+  {
+    "id": "LOW",
+    "title": "Frazzini and Pedersen, Betting Against Beta",
+    "url": "https://www.nber.org/papers/w16601",
+    "scope": "Beta and standalone volatility differ. Leverage constraints matter.",
+    "version": 1
+  },
+  {
+    "id": "NEWS",
+    "title": "DellaVigna and Pollet, Friday earnings",
+    "url": "https://www.nber.org/papers/w11683",
+    "scope": "Announcement timing and inattention motivate drift tests.",
+    "version": 1
+  },
+  {
+    "id": "SEC",
+    "title": "SEC EDGAR APIs",
+    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "scope": "Use acceptance timestamps and original filings.",
+    "version": 1
+  },
+  {
+    "id": "MACRO",
+    "title": "ALFRED vintages",
+    "url": "https://fred.stlouisfed.org/docs/api/fred/alfred.html",
+    "scope": "Use release vintages to avoid revisions.",
+    "version": 1
+  }
+]
