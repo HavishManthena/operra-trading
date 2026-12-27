@@ -1,3 +1,4 @@
+from contextlib import closing
 """Offline audit and idempotent import of frozen results."""
 import json,hashlib
 from agent import read,H
@@ -25,7 +26,7 @@ def audit():
         assert runs[f['evaluation']]['start']==f['start']
         assert all(runs[k]['end_exclusive']==f['start'] for k in f['train'])
         assert runs[f['stress']]['bps']==15
-    with connect() as db:
+    with closing(connect()) as db, db:
         for key,body in runs.items():
             assert key==record(db,'experiment',body)
     print('Verified 316 experiment IDs, 76 folds, 40 strategies and 3 datasets')
@@ -35,4 +36,5 @@ if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('Run without -O')
     audit()
+
 

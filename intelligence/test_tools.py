@@ -7,6 +7,7 @@ from lab import ACTIVE
 class Tools(unittest.TestCase):
     def test_commands(self):
         db=connect(':memory:')
+        self.addCleanup(db.close)
         self.assertEqual(len(call(db,'compare',{})),19)
         for k in range(1,41):
             row=call(db,'report',{'strategy':k})
@@ -21,4 +22,5 @@ class Tools(unittest.TestCase):
         self.assertEqual(call(db,'history',{})[0]['id'],key)
         with self.assertRaises(ValueError):
             call(db,'backtest',dict(strategy=1,end=2026))
+
 

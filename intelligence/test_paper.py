@@ -7,6 +7,7 @@ from paper import risk
 class Paper(unittest.TestCase):
     def setUp(self):
         self.db=connect(':memory:')
+        self.addCleanup(self.db.close)
         self.op('create')
 
     def op(self,action,**kw):
@@ -39,4 +40,5 @@ class Paper(unittest.TestCase):
             self.assertTrue(risk(100,marks,100,100))
         self.assertTrue(risk(98,[0]*3,100,100))
         self.assertTrue(risk(92,[0]*3,93,100))
+
 

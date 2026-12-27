@@ -1,3 +1,4 @@
+from contextlib import closing
 import sys,json,argparse
 from store import encode,record,connect
 from pipeline import ROOT,load,digest
@@ -75,7 +76,7 @@ if __name__=='__main__':
         ap.add_argument('payload',nargs='?',default='{}')
         ap.add_argument('--paper-write',action='store_true')
         a=ap.parse_args()
-        with connect() as db:
+        with closing(connect()) as db, db:
             db.execute('BEGIN IMMEDIATE')
             result=call(db,a.command,json.loads(a.payload),a.paper_write)
             output=encode(dict(ok=True,data=result))
@@ -83,4 +84,5 @@ if __name__=='__main__':
     except Exception as e:
         print(encode(dict(ok=False,error=type(e).__name__,detail=str(e))))
         sys.exit(1)
+
 

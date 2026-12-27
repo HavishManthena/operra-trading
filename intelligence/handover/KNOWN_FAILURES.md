@@ -1,0 +1,9 @@
+# Negative results and boundaries
+
+- Rule 27 ranked first during development but trailed both benchmarks in 2025. With 15 bp it lost about 0.16%. Treat development rank as insufficient evidence.
+- Rule 9 returned zero with its selected 60-session configuration in 2025. Inactivity is not proof of capital protection. Inspect turnover and exposure.
+- Rules 17 and 18 reversed poor development ranks. Only these two exceeded equal weight in 2025. No adjusted holdout result below 0.05. No formal strategy rejection or approval was preregistered. Keep all 19 under evaluation.
+- Registry rows marked DATA_BLOCKED have no inferred returns or executable trade definitions. Their stated histories are proposed minimum acquisition targets. References are family-level context. No intraday volume, OHLC, corporate news, tradable short legs, broad equity universe or vintage macro panel was obtained.
+- This small FX universe excludes carry and actual spreads. FRED can revise earlier data. No historical outage audit or source comparison was performed. Download failure requires retry in isolation. Never synthesize missing quotes. Reads use the frozen snapshot.
+- The 10-observation lag is approximate. Decisions for stateful rules use prior target states. Rebalancing uses delayed pre-existing portfolio weights. A reference print is not a fill guarantee. All paper accounts start in a known historical period. No time-based sandbox prevents a human reading later dates.
+- Normal approximations on a single year of blocks are weak. Signal distance measures allocation similarity only. Deployment, identity enforcement, automatic failure logging for CLI exceptions, full accounting tax lots and portfolio-wide limits across multiple books remain absent. Capture failed commands manually as findings without credentials.
